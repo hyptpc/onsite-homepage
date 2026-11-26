@@ -17,28 +17,56 @@
     </header>
 
     <main>
-      <h3>Experimental monitors</h3>
+      <h3>Online analyzers</h3>
       <ul class="example">
-        <li><a href="http://kazan.intra.j-parc.jp:8081/?monitoring=3000">Online Analyzer</a></li>
-        <li><a href="http://kazan.intra.j-parc.jp:8082/?monitoring=500">Online Scaler</a></li>
-        <li><a href="http://urazato.intra.j-parc.jp:3000/dashboards" target="_blank">Grafana Dashboards</a> (user: oper, pass: himitsu)</li>
-	<li><a href="http://hdcamera-1.j-parc.jp" target="_blank">Hadron Camera</li>
-        <li><a href="webcam.html">Webcam</a></li>
-        <li><a href="oscillo.html">Oscilloscope</a></li>
-	<li>MPPC HV Controller <a href="http://raspi1.monitor.k18br:8000/" target="_blank">raspi1</a>/<a href="http://raspi2.monitor.k18br:8000/" target="_blank">raspi2</a></li>
-	<li><a href="http://urazato.intra.j-parc.jp/mpod-ctrl/?order=1">MPOD Controller</a></li>
-	<li>Data Logger <a href="http://logger1.monitor.k18br/">logger1</a>/<a href="http://logger2.monitor.k18br/">logger2</a></li>
-	<li><a href="/shsdata/">Magnet Temperature Data</a></li>
-	<li><a href="./h2tgt/H2TGTmonitor.html">H2 TGT Monitor</a></li>
-	<li><a href="http://www-cont.j-parc.jp/HD/index">Hadron Facility Status</a></li>
+        <li><a href="http://kazan.intra.j-parc.jp:8081/?monitoring=3000" target="_blank">Online Analyzer</a></li>
+        <li><a href="http://kazan.intra.j-parc.jp:9090/?monitoring=3000" target="_blank">Online Analyzer with HypTPC</a></li>
+        <li><a href="http://kazan.intra.j-parc.jp:8082/?monitoring=500" target="_blank">Online Scaler</a> (<a href="http://192.168.20.90:8010/scaler_live.html" target="_blank">average</a>)</li>
       </ul>
 
-      <h3>Links</h3>
+      <h3>Experimental monitors</h3>
       <ul class="example">
-        <!-- Uncomment and add links as needed -->
-        <li><a href="https://lambda.phys.tohoku.ac.jp/hyptpc-wiki/" target="_blank">HypTPC Wiki</a> (user: hyptpc, pass: beamtime)</li>
+        <li><a href="http://urazato.intra.j-parc.jp:3000/dashboards" target="_blank">Grafana Dashboards</a> (user: oper, pass: himitsu)</li>
+        <li><a href="webcam.html" target="_blank">Webcam</a></li>
+        <li><a href="oscillo.html" target="_blank">Oscilloscope</a></li>
+	<li>Data Logger: <a href="http://logger1.monitor.k18br/" target="_blank">logger1</a>(Magnet Temp.) / <a href="http://logger2.monitor.k18br/" target="_blank">logger2</a>(HypTPC)</li>
+	<li><a href="/shsdata/" target="_blank">Magnet Temperature Data</a></li>
+	<li><a href="./h2tgt/H2TGTmonitor.html" target="_blank">H2 TGT Monitor</a>, <a href="https://forms.gle/bdSqVUvcyaS6kWZVA" target="_blank">LH2 target check form</a></li>
+      </ul>
+
+      <h3>Controllers</h3>
+      <ul class="example">
+	<li>MPPC HV Controller: <a href="http://raspi1.monitor.k18br:8000/" target="_blank">BAC,KVC</a>(raspi1) / <a href="http://raspi2.monitor.k18br:8000/" target="_blank">T1,HTOF</a>(raspi2) / <a href="http://192.168.20.90:8000/" target="_blank">T2,SCH,BH2</a> (192.168.20.90)</li>
+	<li><a href="http://urazato.intra.j-parc.jp/mpod-ctrl/?order=1" target="_blank">MPOD Controller</a></li>
+	<li><a href="http://192.168.20.4:8050/" target="_blank">KVC Mover Controller</a></li>
+      </ul>
+
+      <h3>Facility status</h3>
+      <ul class="example">
+	<li><a href="http://www-cont.j-parc.jp/HD/index" target="_blank">Hadron Facility Status</a></li>
+	<li><a href="http://hdcamera-1.j-parc.jp" target="_blank">Hadron Camera</li>
+	<li><a href="http://www-cont.j-parc.jp/Zlog/OperationLog/JKLINAC/LogViewer" target="_blank">J-PARC ZLog</a> (ask password)</li>
+      </ul>
+
+      <h3>Google sheets</h3>
+      <ul class="example">
+	<li><a href="https://docs.google.com/spreadsheets/d/1yoANFMzv-pRY1uoU0iKfGDXtks7araHeFp7cRrIAMEI/edit?usp=sharing" target="_blank">Run log (2026Nov)</a></li>
 	<li><a href="https://docs.google.com/spreadsheets/d/15mdKpf8XsYQGeS3Jn2fsf6EzJ3n4J3qcTBtkAXsU_FE/edit?usp=sharing" target="_blank">Schedule</a></li>
+	<li><a href="https://docs.google.com/spreadsheets/d/1LTsns4wGT47H_GysSZ9pXehUcJ7HtHsfGZ7ddnBPCNQ/edit?usp=sharing" target="_blank">Layout</a></li>
         <li><a href="https://docs.google.com/spreadsheets/d/1vb5Q4qPQ5gI0qQ8WwyQBFj7zG5bbeyzMlFnVl2cPuj8/edit?usp=sharing" target="_blank">Check sheets</a></li>
+	<li><a href="https://docs.google.com/spreadsheets/d/1P0U_w4yKungULmIA_7dGTlzvKPKREKn7k0yL0rjGDw0/edit?usp=sharing" target="_blank">Down time log</a></li>
+      </ul>
+
+      <h3>Google docs</h3>
+      <ul class="example">
+	<li><a href="https://docs.google.com/document/d/1tFtoPVqFZHsoep0n4ir-qJvMTM4foebX/edit?usp=sharing&ouid=114207110863423404975&rtpof=true&sd=true" target="_blank">TBM sheet</a></li>
+	<li><a href="https://docs.google.com/document/d/1js4OWjF4RvoKzd_kFLzzptOVyErNN4wzGbvOIiuW6DI/edit?usp=sharing" target="_blank">Shit manual</a></li>
+	<li><a href="https://docs.google.com/document/d/1mTUBw4UGY4NaMVAmhx1ZGwv8sVtsaZP14CUDt1tqKy0/edit?usp=drive_link" target="_blank">DAQ manual</a></li>
+      </ul>
+
+      <h3>Other links</h3>
+      <ul class="example">
+        <li><a href="https://lambda.phys.tohoku.ac.jp/hyptpc-wiki/" target="_blank">HypTPC Wiki</a> (user: hyptpc, pass: beamtime)</li>
         <li><a href="https://github.com/hyptpc/" target="_blank">GitHub HypTPC Organization</a></li>
         <li><a href="https://www-online.kek.jp/~sks/gitweb" target="_blank">K1.8 Git Repositories</a></li>
         <li><a href="https://kds.kek.jp/indico/category/2251/" target="_blank">Indico [E72]</a></li>
